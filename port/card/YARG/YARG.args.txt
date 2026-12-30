@@ -1,0 +1,1 @@
+-force-vulkan -screen-fullscreen 1 -screen-width 1280 -screen-height 720 -download-location C:\YARG-Songs -logFile C:\YARG\Player.log
